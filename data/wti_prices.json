@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T11:38:49Z",
- "source": "yahoo,github_csv,fred_api,fred_csv",
+ "updated_at": "2026-12-12T11:54:47Z",
+ "source": "yahoo,github_csv,fred_api",
  "latest_date": "2026-12-11",
  "latest_source": "yahoo",
  "count": 643,
@@ -647,6 +647,6 @@
   "2026-12-08": 84.21,
   "2026-12-09": 82.01,
   "2026-12-10": 81.91,
-  "2026-12-11": 77.67
+  "2026-12-11": 77.2
  }
 }
